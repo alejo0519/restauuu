@@ -1,0 +1,19 @@
+/* nosotros.css */
+.nosotros-section {
+    padding: 60px 20px;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+.nosotros-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.nosotros-section p {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}

@@ -1,0 +1,36 @@
+/* domicilios.css */
+.domicilios-section {
+    padding: 50px;
+    background-color: #e9ecef;
+}
+
+.domicilios-info {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.domicilios-info h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.domicilios-info p {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.zona-cobertura {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.zona {
+    background-color: white;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    width: 200px;
+}

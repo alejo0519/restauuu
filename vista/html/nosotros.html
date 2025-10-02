@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sobre Nosotros - Alejo's Pizza</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/nosotros.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+    <div class="container">
+      <a class="navbar-brand text-danger" href="index.html">
+        <i class="fas fa-pizza-slice me-2"></i>Alejo's Pizza
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+         <li class="nav-item"><a class="nav-link" href="./vista/html/nosotros.html">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="./vista/html/reserva.html">Reserva</a></li>
+          <li class="nav-item"><a class="nav-link" href="./vista/html/domicilios.html">Domicilios</a></li>
+          <li class="nav-item"><a class="nav-link" href="./vista/html/menu.html">Menú</a></li>
+          <li class="nav-item"><a class="nav-link" href="./vista/html/contacto.html">Contacto</a></li>
+          <li class="nav-item"><a class="nav-link active" href="./vista/html/login.php">Acceso</a></li>
+        
+        </ul>
+        
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero-section position-relative" style="background: url('../imagenes/nosostros.png') center center/cover no-repeat; height: 70vh;">
+    <div class="hero-overlay position-absolute top-0 start-0 w-100 h-100" style="background: rgba(0, 0, 0, 0.5);"></div>
+    <div class="container text-white text-center d-flex align-items-center justify-content-center" style="height: 70vh; position: relative; z-index: 2;">
+      <div>
+        <h1 class="display-3 fw-bold">Sobre Nosotros</h1>
+        <p class="lead">Pasión, tradición y sabor desde 2010</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Sobre Nosotros -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-6">
+          <h2 class="text-danger mb-3"><i class="fas fa-history me-2"></i>Nuestra Historia</h2>
+          <p>
+            Alejo's Pizza nació en 2010 como un pequeño local de barrio con un sueño: 
+            compartir la receta familiar de la abuela Aleja. Con masa artesanal, ingredientes frescos 
+            y un horno de leña, rápidamente nos convertimos en el lugar favorito de la comunidad.
+          </p>
+        </div>
+      </div>
+
+      <div class="row g-4 mt-5">
+        <div class="col-md-6 order-md-2">
+          <h2 class="text-danger mb-3"><i class="fas fa-bullseye me-2"></i>Misión</h2>
+          <p>
+            Nuestra misión es unir a las personas alrededor de una pizza auténtica, 
+            llena de sabor y preparada con cariño. Queremos que cada bocado cuente 
+            una historia de tradición y pasión.
+          </p>
+        </div>
+      </div>
+
+      <div class="row g-4 mt-5">
+        <div class="col-md-12">
+          <h2 class="text-danger mb-3"><i class="fas fa-heart me-2"></i>Valores</h2>
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item"><i class="fas fa-check text-danger me-2"></i>Calidad en cada ingrediente</li>
+            <li class="list-group-item"><i class="fas fa-check text-danger me-2"></i>Pasión por la pizza artesanal</li>
+            <li class="list-group-item"><i class="fas fa-check text-danger me-2"></i>Compromiso con nuestra comunidad</li>
+            <li class="list-group-item"><i class="fas fa-check text-danger me-2"></i>Sostenibilidad y frescura</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3">
+    <div class="container">
+      <p>&copy; 2025 Alejo's Pizza. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

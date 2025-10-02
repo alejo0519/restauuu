@@ -1,0 +1,92 @@
+/* menu.css */
+.menu-section {
+    padding: 60px 20px;
+    background-color: #fff;
+}
+
+.menu-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.menu-card {
+    width: 250px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.menu-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.menu-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.menu-card .menu-info {
+    padding: 15px;
+    text-align: center;
+}
+
+.menu-card .menu-info h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.menu-card .menu-info p {
+    font-size: 1rem;
+    color: #555;
+}
+/* menu.css */
+.menu-section {
+    padding: 60px 20px;
+    background-color: #fff;
+}
+
+.menu-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.menu-card {
+    width: 250px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.menu-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.menu-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.menu-card .menu-info {
+    padding: 15px;
+    text-align: center;
+}
+
+.menu-card .menu-info h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.menu-card .menu-info p {
+    font-size: 1rem;
+    color: #555;
+}
